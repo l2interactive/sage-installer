@@ -34,10 +34,10 @@
     }
   },
   "require": {
-    "illuminate/console": "~10.43",
-    "illuminate/filesystem": "~10.43",
+    "illuminate/console": "~12.77.0",
+    "illuminate/filesystem": "~12.77.0",
     "ramsey/uuid": "^4.7.4",
-    "symfony/process": "^6.0"
+    "symfony/process": "^7.0"
   },
   "require-dev": {
     "squizlabs/php_codesniffer": "^3.5"
